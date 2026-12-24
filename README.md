@@ -2,9 +2,7 @@
 
 A Vue.js set of components to scan barcodes and QR codes (or upload images).
 
-## Enhancements
-
-> The following bug fixes, features & improvements over the abandoned package by [olefirenko](https://github.com/olefirenko/vue-barcode-reader)
+## Enhanced Features
 
 * Uses latest version of the ZXing library which greatly increases scanning speed and compatibility.
 * On startup, searches all available rear-facing cameras to find the most ideal camera for barcode scanning, preferably one with torch (flash) and autofocus.  Also saves this ideal camera to local storage for faster startup on repeat scans.
