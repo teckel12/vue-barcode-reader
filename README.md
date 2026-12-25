@@ -29,7 +29,7 @@ A Vue.js set of components to scan barcodes and QR codes (or upload images).
 The easiest way to use Vue Barcode Reader is to install it with **npm** or **yarn**.
 
 ```sh
-npm install @teckel/vue-barcode-reader --save
+npm install @teckel/vue-barcode-reader
 ```
 
 Or
